@@ -1,0 +1,17 @@
+definition_version: 2
+entities:
+  ai_credit_dashboard:
+    type: streamlit
+    identifier:
+      name: AI_CREDIT_USAGE_DASHBOARD
+      database: APPLICATION_DB
+      schema: APPLICATION_SCHEMA
+    query_warehouse: DEMO_WH
+    compute_pool: STREAMLIT_DEDICATED_POOL
+    runtime_name: SYSTEM$ST_CONTAINER_RUNTIME_PY3_11
+    external_access_integrations:
+      - PYPI_ACCESS_INTEGRATION
+    main_file: streamlit_app.py
+    artifacts:
+      - streamlit_app.py
+      - pyproject.toml

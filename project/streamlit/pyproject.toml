@@ -1,0 +1,9 @@
+[project]
+name = "ai-credit-usage-dashboard"
+version = "0.1.0"
+description = "Snowflake AI Services Credit Usage Dashboard"
+requires-python = ">=3.11"
+dependencies = [
+    "streamlit>=1.52.0",
+    "pandas>=2.0.0",
+]
